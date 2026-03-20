@@ -1,0 +1,39 @@
+# Robots.txt for Dhanika Gawali Portfolio
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /.git/
+Disallow: /node_modules/
+
+# Google-specific
+User-agent: Googlebot
+Allow: /
+
+# Bing-specific
+User-agent: Bingbot
+Allow: /
+
+# LLM Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Crawl delay (milliseconds)
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://portfolio-be2ba.firebaseapp.com/sitemap.xml
+
+# LLM Configuration
+LLM-Config: https://portfolio-be2ba.firebaseapp.com/llm.txt
+
+# Host
+Host: https://portfolio-be2ba.firebaseapp.com

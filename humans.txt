@@ -1,0 +1,12 @@
+/* humanstxt.org */
+
+/* TEAM */
+Developer: Dhanika Gawali
+Contact: dhanika@example.com
+Twitter: @dhanikagawali
+GitHub: github.com/dhanikagawali
+Location: India
+
+/* THANKS */
+Font: Google Fonts (Poppins, Orbitron, Inter)
+Inspiration: Modern web design trends

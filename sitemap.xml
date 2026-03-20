@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
+        xmlns:geo="http://www.google.com/geo/schemas/sitemap/1.0">
+  
+  <url>
+    <loc>https://portfolio-be2ba.firebaseapp.com/</loc>
+    <lastmod>2026-03-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://portfolio-be2ba.firebaseapp.com/og-image.jpg</image:loc>
+      <image:title>Dhanika Gawali Portfolio</image:title>
+    </image:image>
+    <mobile:mobile type="desktop"/>
+    <geo:geo>
+      <geo:format>kml</geo:format>
+    </geo:geo>
+    <geo:location>
+      <geo:latitude>20.5937</geo:latitude>
+      <geo:longitude>78.9629</geo:longitude>
+      <geo:country>IN</geo:country>
+    </geo:location>
+  </url>
+  
+</urlset>

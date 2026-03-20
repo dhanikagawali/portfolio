@@ -1,0 +1,33 @@
+{
+  "name": "Dhanika Gawali — Full Stack Developer & Designer",
+  "short_name": "Dhanika Portfolio",
+  "description": "Full stack developer and designer portfolio showcasing projects and expertise",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04000a",
+  "theme_color": "#6b00cc",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 192 192%22><rect fill=%22%236b00cc%22 width=%22192%22 height=%22192%22/><text y=%22140%22 font-size=%22150%22>💻</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 512 512%22><rect fill=%22%236b00cc%22 width=%22512%22 height=%22512%22/><text y=%22380%22 font-size=%22400%22>💻</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 540 720%22><rect fill=%22%2304000a%22 width=%22540%22 height=%22720%22/></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "categories": ["productivity", "business"],
+  "screenshots": []
+}
